@@ -1,3 +1,7 @@
+2021-04-08
+ - Update to support 5.0
+ - V8-9.7.106 (Win64, Mac, Linux, Android, iOS)
+
 2021-01-08
  - Update to support 4.26
 
